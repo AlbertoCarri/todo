@@ -19,8 +19,3 @@ task('reload:php-fpm', function () {
 
 after('deploy:failed', 'deploy:unlock');
 after('deploy', 'reload:php-fpm');
-
-// SOLO para el primer deploy (aún no existe el .env). Bórralo después.
-task('artisan:migrate', function () {
-    writeln('Skipping artisan:migrate');
-});

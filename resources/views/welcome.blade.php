@@ -11,7 +11,7 @@
         http-equiv="X-UA-Compatible"
         content="ie=edge"
     >
-    <title>Todo Application</title>
+    <title>Todo Application - Alberto</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
